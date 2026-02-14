@@ -16,7 +16,7 @@ Envy E-commerce is a modern and responsive e-commerce web application built with
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/rudra-xi/envy-ecommerce.git
+   git clone https://github.com/jvkedev/envy-ecommerce.git
    ```
 
 2. Navigate to the project directory:
@@ -51,7 +51,7 @@ Envy E-commerce is a modern and responsive e-commerce web application built with
 
 ## Author
 
-[Rudra-xi](https://github.com/rudra-xi).
+[JVKE](https://github.com/jvkedev).
 
 ## License
 
