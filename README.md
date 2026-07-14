@@ -53,6 +53,3 @@ Envy E-commerce is a modern and responsive e-commerce web application built with
 
 [JVKE](https://github.com/jvkedev).
 
-## License
-
-This project is licensed under the MIT License. See the [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](/LICENSE) file for more information.
